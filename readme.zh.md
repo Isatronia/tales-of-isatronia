@@ -12,7 +12,7 @@ tags: [Tales of Isatronia]
 ## 作品目录
 
 ### 俄利翁传系列（Biography of Elion）
-- [《明多司之城》](tales/the-castle-of-mindose/The%20Castle%20of%20Mindosee.zh.md) — 已完结（定稿）
+- [《明多司之城》](tales/Biography%20of%20Elion/The%20Castle%20of%20Mindosee.zh.md) — 已完结（定稿）
 
 ## 阅读说明
 

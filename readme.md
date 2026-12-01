@@ -12,7 +12,7 @@ This repository is a pure-literature archive dedicated solely to finalized origi
 ## Works
 
 ### Biography of Elion
-- [*The Castle of Mindose* (`《明多司之城》`)](tales/the-castle-of-mindose/The%20Castle%20of%20Mindosee.zh.md) — Completed (Chinese)
+- [*The Castle of Mindose* (`《明多司之城》`)](tales/Biography%20of%20Elion/The%20Castle%20of%20Mindosee.zh.md) — Completed (Chinese)
 
 ## Reading Notes
 
